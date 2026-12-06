@@ -7,7 +7,8 @@ const schema = z.object({
   // /api/* is forwarded to the API project so the sign-in cookie stays first-party).
   VITE_API_BASE_URL: z
     .string()
-    .refine((v) => v.startsWith('/') || /^https?:\/\/[^\s]+$/.test(v), 'Must be a full URL or a path starting with /'),
+    .refine((v) => v.startsWith('/') || /^https?:\/\/[^\s]+$/.test(v), 'Must be a full URL or a path starting with /')
+    .default('/api/v1'), // web app and API on the same site (this project) - no .env needed
   VITE_USE_MOCK: z.enum(['true', 'false']).default('false'),
   VITE_IDLE_TIMEOUT_MINUTES: z.coerce.number().int().min(1).max(480).default(30),
   VITE_APP_NAME: z.string().min(1).default('TuitionHub'),
