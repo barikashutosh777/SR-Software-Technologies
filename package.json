@@ -1,0 +1,32 @@
+{
+  "name": "tuitionhub-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TuitionHub: web app (web/, React + Vite) and API (/api/v1, Next.js) in one project. Runs in VS Code, deploys to Vercel as one project.",
+  "scripts": {
+    "postinstall": "npm --prefix web install --no-audit --no-fund",
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "next dev -p 8080",
+    "build": "npm --prefix web run build && next build",
+    "start": "next start -p 8080",
+    "typecheck": "tsc --noEmit && npm --prefix web exec tsc -- -b --noEmit",
+    "create-admin": "node scripts/create-admin.mjs"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.0",
+    "next": "^15.5.29",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "theme": {
+    "primary": "#4F46E5",
+    "accent": "#F59E0B",
+    "dark": "#0B1026",
+    "text": "#0F172A",
+    "gradientFrom": "#6366F1",
+    "gradientTo": "#EC4899"
+  },
+  "announcement": {
+    "active": true,
+    "text": "New: tests & marks with student progress reports, WhatsApp contact on every profile, and hostel warden contacts."
+  },
+  "hero": {
+    "badge": "Made in Bengaluru for Indian institutions",
+    "title": "Run your whole institute from",
+    "highlight": "one simple app",
+    "subtitle": "Students, fees, attendance, timetable, tests, staff salary and hostels, all in one place. Branded with your logo. Start free for 30 days, no card needed.",
+    "primaryCta": "Join as institution",
+    "secondaryCta": "See plans & pricing",
+    "stats": [
+      {
+        "value": "30 days",
+        "label": "free trial"
+      },
+      {
+        "value": "9+",
+        "label": "modules"
+      },
+      {
+        "value": "100%",
+        "label": "cloud, works on mobile"
+      }
+    ]
+  },
+  "about": {
+    "title": "About SR Software Technologies",
+    "body": "We are a software company based in Peenya 2nd Stage, Bengaluru. We build practical, affordable software for tuition centres, coaching institutes, schools, colleges and hostels, and custom software for businesses.",
+    "points": [
+      "Local support on phone and WhatsApp",
+      "Your data stays private to your institution",
+      "Pay only for the modules you use",
+      "Regular free updates with new features"
+    ]
+  },
+  "servicesTitle": "What we do",
+  "servicesSubtitle": "Products and services from SR Software Technologies",
+  "services": [
+    {
+      "id": "svc_1",
+      "icon": "graduation",
+      "title": "TuitionHub institution software",
+      "description": "Complete management for tuition, coaching, schools, colleges and hostels. Ready to use in a day.",
+      "price": "From ₹799 / month",
+      "active": true
+    },
+    {
+      "id": "svc_2",
+      "icon": "code",
+      "title": "Custom software development",
+      "description": "Web and mobile apps built for your business process, using Java, Spring Boot and React.",
+      "price": "Quote on request",
+      "active": true
+    },
+    {
+      "id": "svc_3",
+      "icon": "globe",
+      "title": "Website design",
+      "description": "Fast, mobile-friendly websites for institutes and small businesses, with your branding.",
+      "price": "From ₹9,999",
+      "active": true
+    },
+    {
+      "id": "svc_4",
+      "icon": "headset",
+      "title": "Setup, data import & training",
+      "description": "We import your students and fees from Excel and train your staff on video call.",
+      "price": "Free with yearly plans",
+      "active": true
+    }
+  ],
+  "featuresTitle": "Everything your institute needs",
+  "featuresSubtitle": "Turn on only the modules you need. Add more any time.",
+  "features": [
+    {
+      "id": "ftr_1",
+      "icon": "users",
+      "title": "Students & admissions",
+      "description": "Class-wise onboarding, profiles, guardians, documents and photo.",
+      "active": true
+    },
+    {
+      "id": "ftr_2",
+      "icon": "wallet",
+      "title": "Fees & receipts",
+      "description": "Monthly, yearly and extra fees, part payments, dues, receipts and reminders.",
+      "active": true
+    },
+    {
+      "id": "ftr_3",
+      "icon": "calendar",
+      "title": "Attendance & timetable",
+      "description": "Daily and class-wise attendance, calendar, holidays and track sheets.",
+      "active": true
+    },
+    {
+      "id": "ftr_4",
+      "icon": "chart",
+      "title": "Tests & progress reports",
+      "description": "Marks, ranks, ratings, improvement trend and reports for parents.",
+      "badge": "New",
+      "active": true
+    },
+    {
+      "id": "ftr_5",
+      "icon": "clock",
+      "title": "Staff, leave & payroll",
+      "description": "Shifts, late marks, leave approvals and one-click salary slips.",
+      "active": true
+    },
+    {
+      "id": "ftr_6",
+      "icon": "bed",
+      "title": "Hostel management",
+      "description": "Multiple hostels, colour-coded beds, allocations, rent and wardens.",
+      "active": true
+    },
+    {
+      "id": "ftr_7",
+      "icon": "message",
+      "title": "WhatsApp in one click",
+      "description": "Message parents, staff and wardens with ready templates.",
+      "badge": "New",
+      "active": true
+    },
+    {
+      "id": "ftr_8",
+      "icon": "shield",
+      "title": "Secure & private",
+      "description": "Role-based access, audit log, encrypted connection and daily backups.",
+      "active": true
+    },
+    {
+      "id": "ftr_9",
+      "icon": "smartphone",
+      "title": "Works on any phone",
+      "description": "No app to install. Open in the browser on mobile, tablet or laptop.",
+      "active": true
+    }
+  ],
+  "pricingTitle": "Simple pricing",
+  "pricingSubtitle": "Every plan starts with a 30-day free trial. Cancel any time.",
+  "offers": [
+    {
+      "id": "off_1",
+      "title": "Launch offer: 20% off yearly plans",
+      "description": "Pay yearly and save 20% on top of the yearly discount.",
+      "code": "LAUNCH20",
+      "discountPercent": 20,
+      "extraFreeDays": 0,
+      "validUntil": null,
+      "active": true,
+      "highlight": true,
+      "planIds": []
+    },
+    {
+      "id": "off_2",
+      "title": "Extra 15 days free",
+      "description": "Use this code when you join to get 45 days free instead of 30.",
+      "code": "EXTRA15",
+      "discountPercent": 0,
+      "extraFreeDays": 15,
+      "validUntil": null,
+      "active": true,
+      "highlight": false,
+      "planIds": []
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq_1",
+      "q": "Is there really a free trial?",
+      "a": "Yes. Every new institution gets 30 days free with all features of the chosen plan. No card or payment is needed to start."
+    },
+    {
+      "id": "faq_2",
+      "q": "What happens after the free trial?",
+      "a": "You choose a plan and pay by UPI or bank transfer. Your data stays safe. If you do not pay, the app becomes read-only until you renew."
+    },
+    {
+      "id": "faq_3",
+      "q": "Can I use only the modules I need?",
+      "a": "Yes. You can take only Students & Fees, only Staff & Payroll, only Hostel, or everything together."
+    },
+    {
+      "id": "faq_4",
+      "q": "Will my logo and colours be shown?",
+      "a": "Yes. Your institution gets its own login page with your logo, banner and colours."
+    },
+    {
+      "id": "faq_5",
+      "q": "Is my data safe?",
+      "a": "Each institution can see only its own data. Access is controlled by roles, every change is logged, and backups are taken daily."
+    }
+  ],
+  "contact": {
+    "phone": "+91 90000 00000",
+    "whatsapp": "9000000000",
+    "email": "support@example.com",
+    "address": "Peenya 2nd Stage, Bengaluru, Karnataka 560058",
+    "hours": "Mon - Sat, 9:30 AM - 7:00 PM"
+  },
+  "sections": {
+    "services": true,
+    "features": true,
+    "pricing": true,
+    "offers": true,
+    "faq": true,
+    "contact": true
+  },
+  "payment": {
+    "upiId": "srsoftware@upi",
+    "payeeName": "SR Software Technologies",
+    "bankName": "Your bank name",
+    "accountName": "SR Software Technologies",
+    "accountNumber": "XXXXXXXXXXXX",
+    "ifsc": "XXXX0000000",
+    "instructions": "Pay by UPI or bank transfer, then enter the UTR / transaction ID below. We activate your plan within a few working hours after checking the payment."
+  }
+}

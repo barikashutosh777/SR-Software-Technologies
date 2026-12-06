@@ -1,0 +1,45 @@
+/** Permission codes. Must match the backend's permission table. */
+export const P = {
+  DASHBOARD_VIEW: 'DASHBOARD_VIEW',
+  INSTITUTION_MANAGE: 'INSTITUTION_MANAGE',
+  BRANDING_MANAGE: 'BRANDING_MANAGE',
+  USER_MANAGE: 'USER_MANAGE',
+  ACADEMIC_MANAGE: 'ACADEMIC_MANAGE',
+  STUDENT_VIEW: 'STUDENT_VIEW',
+  STUDENT_EDIT: 'STUDENT_EDIT',
+  STUDENT_DELETE: 'STUDENT_DELETE',
+  STUDENT_ATTENDANCE: 'STUDENT_ATTENDANCE',
+  EXAM_MANAGE: 'EXAM_MANAGE',
+  STAFF_VIEW: 'STAFF_VIEW',
+  STAFF_MANAGE: 'STAFF_MANAGE',
+  STAFF_ATTENDANCE: 'STAFF_ATTENDANCE',
+  LEAVE_APPROVE: 'LEAVE_APPROVE',
+  PAYROLL_VIEW: 'PAYROLL_VIEW',
+  PAYROLL_MANAGE: 'PAYROLL_MANAGE',
+  FEE_SETUP: 'FEE_SETUP',
+  FEE_CHARGE_CREATE: 'FEE_CHARGE_CREATE',
+  FEE_CHARGE_CANCEL: 'FEE_CHARGE_CANCEL',
+  FEE_GENERATE: 'FEE_GENERATE',
+  PAYMENT_VIEW: 'PAYMENT_VIEW',
+  PAYMENT_RECORD: 'PAYMENT_RECORD',
+  PAYMENT_VOID: 'PAYMENT_VOID',
+  REPORT_VIEW: 'REPORT_VIEW',
+  HOSTEL_VIEW: 'HOSTEL_VIEW',
+  HOSTEL_MANAGE: 'HOSTEL_MANAGE',
+  HOSTEL_ALLOCATE: 'HOSTEL_ALLOCATE',
+  EXPENSE_VIEW: 'EXPENSE_VIEW',
+  EXPENSE_MANAGE: 'EXPENSE_MANAGE',
+  AUDIT_VIEW: 'AUDIT_VIEW',
+  SELF_SERVICE: 'SELF_SERVICE',
+  // App owner (SR Software Technologies) console
+  PLATFORM_VIEW: 'PLATFORM_VIEW', // dashboard, institutions (read)
+  PLATFORM_SUPPORT: 'PLATFORM_SUPPORT', // extend trials, free months
+  PLATFORM_BILLING: 'PLATFORM_BILLING', // verify subscription payments
+  PLATFORM_ADMIN: 'PLATFORM_ADMIN', // plans, website, company settings, institution status
+  PLATFORM_TEAM: 'PLATFORM_TEAM', // add / remove company team members
+} as const;
+
+/** True for permissions of the app owner console (never given to institution users). */
+export const isPlatformPerm = (p: string) => p.startsWith('PLATFORM_');
+
+export type Permission = (typeof P)[keyof typeof P];

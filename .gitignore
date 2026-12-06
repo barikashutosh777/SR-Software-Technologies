@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+.env*.local
+*.log
+.vercel
+next-env.d.ts
+
+# built web app (made by "npm run build")
+/public

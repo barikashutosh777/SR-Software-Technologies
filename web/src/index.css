@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 30 58 138;
+  --brand-dark: 23 37 84;
+  --brand-light: 224 231 255;
+  --accent: 37 99 235;
+}
+
+@layer components {
+  .card { @apply rounded-xl border border-slate-200 bg-white shadow-sm; }
+  .input {
+    @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-800
+      placeholder:text-slate-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20
+      disabled:cursor-not-allowed disabled:bg-slate-100;
+  }
+  .label { @apply mb-1 block text-sm font-medium text-slate-700; }
+  .th { @apply whitespace-nowrap px-3 py-2.5 text-left text-xs font-semibold uppercase tracking-wide text-slate-500; }
+  .td { @apply px-3 py-2.5 text-sm text-slate-700; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+}
+
+/* ---------------------------------------------------------------- phones */
+@layer utilities {
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+@media (max-width: 639px) {
+  /* iPhone Safari zooms in when a text box is smaller than 16px; keep them at 16px on phones. */
+  .input, input[type='text'], input[type='email'], input[type='tel'], input[type='number'], input[type='password'], input[type='search'], input[type='date'], input[type='time'], input[type='month'], select, textarea { font-size: 16px; }
+  /* Filters placed in a card heading: share the row, two per line. */
+  .card-title:has(select) { flex: 1 1 100%; }
+  .card-title > .flex:has(select) { width: 100%; }
+  .card-title > .flex:has(select) > * { flex: 1 1 9rem; min-width: 0; }
+  .card-title select { width: 100%; }
+}
+html { -webkit-text-size-adjust: 100%; }
+body { overscroll-behavior-y: none; }

@@ -1,0 +1,42 @@
+/* Landing page only (loaded with the landing chunk). Respects reduced-motion. */
+.lp-scene { perspective: 1400px; }
+.lp-stage { transform-style: preserve-3d; transition: transform 0.25s ease-out; }
+.lp-layer { transform-style: preserve-3d; }
+.lp-float { animation: lp-float 7s ease-in-out infinite; }
+.lp-float-slow { animation: lp-float 10s ease-in-out infinite; }
+.lp-delay-1 { animation-delay: -2s; }
+.lp-delay-2 { animation-delay: -4s; }
+@keyframes lp-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -14px; } }
+
+.lp-cube { width: var(--s); height: var(--s); position: relative; transform-style: preserve-3d; animation: lp-spin 18s linear infinite; }
+.lp-cube > div { position: absolute; inset: 0; border: 1px solid rgb(255 255 255 / 0.35); background: linear-gradient(135deg, rgb(255 255 255 / 0.22), rgb(255 255 255 / 0.04)); backdrop-filter: blur(2px); }
+.lp-cube > div:nth-child(1) { transform: rotateY(0deg) translateZ(calc(var(--s) / 2)); }
+.lp-cube > div:nth-child(2) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+.lp-cube > div:nth-child(3) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+.lp-cube > div:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+.lp-cube > div:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
+.lp-cube > div:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+@keyframes lp-spin { from { transform: rotateX(0) rotateY(0); } to { transform: rotateX(360deg) rotateY(360deg); } }
+
+.lp-grid { background-image: linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px); background-size: 48px 48px; transform: rotateX(62deg); transform-origin: top; animation: lp-grid 12s linear infinite; mask-image: linear-gradient(to bottom, black 10%, transparent 85%); }
+@keyframes lp-grid { from { background-position: 0 0; } to { background-position: 0 48px; } }
+
+.lp-orb { filter: blur(70px); opacity: 0.55; animation: lp-orb 14s ease-in-out infinite alternate; }
+@keyframes lp-orb { from { transform: translate(0, 0) scale(1); } to { transform: translate(40px, -30px) scale(1.15); } }
+
+.lp-gradient-text { background: linear-gradient(90deg, var(--lp-from), var(--lp-to)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lp-reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.lp-reveal.lp-in { opacity: 1; transform: none; }
+
+.lp-tilt { transform-style: preserve-3d; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.lp-tilt:hover { box-shadow: 0 24px 48px -16px rgb(15 23 42 / 0.25); }
+
+.lp-shine { position: relative; overflow: hidden; }
+.lp-shine::after { content: ''; position: absolute; inset: -50%; background: linear-gradient(120deg, transparent 40%, rgb(255 255 255 / 0.35) 50%, transparent 60%); transform: translateX(-100%); animation: lp-shine 4s ease-in-out infinite; }
+@keyframes lp-shine { 0%, 60% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-float, .lp-float-slow, .lp-cube, .lp-grid, .lp-orb, .lp-shine::after { animation: none !important; }
+  .lp-reveal { opacity: 1; transform: none; transition: none; }
+  .lp-stage { transition: none; }
+}
