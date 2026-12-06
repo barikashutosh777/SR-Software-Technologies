@@ -9,77 +9,81 @@
   },
   "announcement": {
     "active": true,
-    "text": "New: tests & marks with student progress reports, WhatsApp contact on every profile, and hostel warden contacts."
+    "text": "Hot right now: TuitionHub institution software with a 30-day free trial. Internships open in web, app and software development."
   },
   "hero": {
-    "badge": "Made in Bengaluru for Indian institutions",
-    "title": "Run your whole institute from",
-    "highlight": "one simple app",
-    "subtitle": "Students, fees, attendance, timetable, tests, staff salary and hostels, all in one place. Branded with your logo. Start free for 30 days, no card needed.",
-    "primaryCta": "Join as institution",
+    "badge": "IT services · Software products · Internships",
+    "title": "Websites, apps and software that",
+    "highlight": "grow your business",
+    "subtitle": "TuitionHub is an IT company. We build websites, web and mobile apps and custom software, and we train students through real-project internships. Our hottest product right now: TuitionHub institution software for tuition centres, coaching institutes, schools, colleges and hostels.",
+    "primaryCta": "Try TuitionHub free",
     "secondaryCta": "See plans & pricing",
     "stats": [
       {
         "value": "30 days",
-        "label": "free trial"
+        "label": "free TuitionHub trial"
       },
       {
-        "value": "9+",
-        "label": "modules"
+        "value": "Web & Apps",
+        "label": "custom development"
       },
       {
-        "value": "100%",
-        "label": "cloud, works on mobile"
+        "value": "Open",
+        "label": "internships"
       }
     ]
   },
   "about": {
-    "title": "About SR Software Technologies",
-    "body": "We are a software company based in Peenya 2nd Stage, Bengaluru. We build practical, affordable software for tuition centres, coaching institutes, schools, colleges and hostels, and custom software for businesses.",
+    "title": "About TuitionHub",
+    "body": "We are an IT company that builds practical, affordable software. We design websites, develop web and mobile applications, deliver custom software and IT services for businesses, and train students through hands-on internships. Our flagship product, TuitionHub institution software, runs tuition centres, coaching institutes, schools, colleges and hostels.",
     "points": [
-      "Local support on phone and WhatsApp",
-      "Your data stays private to your institution",
-      "Pay only for the modules you use",
-      "Regular free updates with new features"
+      "Website design & development",
+      "Web and mobile app development",
+      "Custom software & IT services",
+      "Internships with real projects",
+      "Support on phone, WhatsApp and email",
+      "Your data stays private and secure"
     ]
   },
-  "servicesTitle": "What we do",
-  "servicesSubtitle": "Products and services from SR Software Technologies",
+  "servicesTitle": "Our services",
+  "servicesSubtitle": "IT services, software products and internships",
   "services": [
     {
       "id": "svc_1",
       "icon": "graduation",
       "title": "TuitionHub institution software",
-      "description": "Complete management for tuition, coaching, schools, colleges and hostels. Ready to use in a day.",
-      "price": "From ₹799 / month",
+      "description": "Our hottest product. Students, fees, attendance, tests, staff salary and hostels in one app for tuition, coaching, schools, colleges and hostels.",
+      "badge": "Hot",
+      "price": "30 days free, then from ₹799 / month",
       "active": true
     },
     {
       "id": "svc_2",
-      "icon": "code",
-      "title": "Custom software development",
-      "description": "Web and mobile apps built for your business process, using Java, Spring Boot and React.",
+      "icon": "globe",
+      "title": "Website & app development",
+      "description": "Fast, mobile-friendly websites, web apps and mobile apps for businesses, shops, clinics and institutes, with your branding.",
       "price": "Quote on request",
       "active": true
     },
     {
       "id": "svc_3",
-      "icon": "globe",
-      "title": "Website design",
-      "description": "Fast, mobile-friendly websites for institutes and small businesses, with your branding.",
-      "price": "From ₹9,999",
+      "icon": "code",
+      "title": "Custom software & IT services",
+      "description": "Software built around your business process using Java, Spring Boot and React, plus hosting, maintenance and IT support.",
+      "price": "Quote on request",
       "active": true
     },
     {
       "id": "svc_4",
-      "icon": "headset",
-      "title": "Setup, data import & training",
-      "description": "We import your students and fees from Excel and train your staff on video call.",
-      "price": "Free with yearly plans",
+      "icon": "rocket",
+      "title": "Internships",
+      "description": "Hands-on internships in web development, Java & Spring Boot, React and app development. Work on real projects and get a certificate.",
+      "badge": "Open",
+      "price": "Apply by email or WhatsApp",
       "active": true
     }
   ],
-  "featuresTitle": "Everything your institute needs",
+  "featuresTitle": "TuitionHub: everything your institute needs",
   "featuresSubtitle": "Turn on only the modules you need. Add more any time.",
   "features": [
     {
@@ -178,6 +182,21 @@
   ],
   "faqs": [
     {
+      "id": "faq_0",
+      "q": "What services do you offer?",
+      "a": "Website design and development, web and mobile app development, custom software and IT services, internships for students, and our TuitionHub institution software."
+    },
+    {
+      "id": "faq_6",
+      "q": "How do I apply for an internship?",
+      "a": "Email srsoftwaretechnologies@outlook.com or WhatsApp +91 72050 77218 with your name, college, course and the area you are interested in (web, Java/Spring Boot, React or app development). We will contact you with the next steps."
+    },
+    {
+      "id": "faq_7",
+      "q": "Can you build a website or app for my business?",
+      "a": "Yes. Tell us what you need by phone, WhatsApp or email and we will share a plan and a quote."
+    },
+    {
       "id": "faq_1",
       "q": "Is there really a free trial?",
       "a": "Yes. Every new institution gets 30 days free with all features of the chosen plan. No card or payment is needed to start."
@@ -204,9 +223,9 @@
     }
   ],
   "contact": {
-    "phone": "+91 90000 00000",
-    "whatsapp": "9000000000",
-    "email": "support@example.com",
+    "phone": "+91 72050 77218",
+    "whatsapp": "917205077218",
+    "email": "srsoftwaretechnologies@outlook.com",
     "address": "Peenya 2nd Stage, Bengaluru, Karnataka 560058",
     "hours": "Mon - Sat, 9:30 AM - 7:00 PM"
   },

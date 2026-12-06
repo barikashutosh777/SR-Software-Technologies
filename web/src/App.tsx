@@ -4,6 +4,7 @@ import { queryClient } from '@/lib/queryClient';
 import { AuthProvider } from '@/auth/AuthProvider';
 import { ToastProvider } from '@/components/ui';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
+import { ConsentPopup } from '@/components/ConsentPopup';
 import { router } from './router';
 
 export function App() {
@@ -13,6 +14,7 @@ export function App() {
         <ToastProvider>
           <AuthProvider>
             <RouterProvider router={router} />
+            <ConsentPopup />
           </AuthProvider>
         </ToastProvider>
       </QueryClientProvider>

@@ -71,7 +71,7 @@ export function LandingPage() {
   const [bar, setBar] = useState(true);
   const [copied, setCopied] = useState('');
   useReveal(data);
-  useEffect(() => { if (data) document.title = `${data.company.name} · TuitionHub`; }, [data]);
+  useEffect(() => { if (data) document.title = data.company.name === 'TuitionHub' ? 'TuitionHub · IT services, software & internships' : `${data.company.name} · TuitionHub`; }, [data]);
 
   const vars = useMemo(() => {
     const t = data?.site.theme;
@@ -106,7 +106,7 @@ export function LandingPage() {
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4 sm:px-6">
           <a href="#top" className="flex items-center gap-2.5 text-white">
             {company.logoUrl ? <img src={company.logoUrl} alt="" className="h-9 w-9 rounded-lg object-contain" /> : <span className="flex h-9 w-9 items-center justify-center rounded-lg text-sm font-bold" style={{ background: 'linear-gradient(135deg, var(--lp-from), var(--lp-to))' }}>{initials}</span>}
-            <span className="min-w-0 leading-tight"><span className="block truncate text-sm font-bold">{company.name}</span><span className="block text-[11px] text-white/60">TuitionHub</span></span>
+            <span className="min-w-0 leading-tight"><span className="block truncate text-sm font-bold">{company.name}</span><span className="block text-[11px] text-white/60">IT services · Software</span></span>
           </a>
           <nav className="hidden flex-1 items-center justify-center gap-5 lg:flex" aria-label="Sections">{links.map(([h, l]) => <a key={h} href={h} className="text-sm text-white/75 transition hover:text-white">{l}</a>)}</nav>
           <div className="ml-auto hidden items-center gap-2 md:flex">
