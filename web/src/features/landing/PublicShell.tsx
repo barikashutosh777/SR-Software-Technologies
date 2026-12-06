@@ -12,7 +12,7 @@ export function PublicShell({ title, subtitle, side, children }: { title: string
   const { data } = useQuery({ queryKey: ['publicSite'], queryFn: siteApi.get, staleTime: 60_000 });
   const t = data?.site.theme ?? { primary: '#4F46E5', accent: '#F59E0B', dark: '#0B1026', gradientFrom: '#6366F1', gradientTo: '#EC4899', text: '#0F172A' };
   const vars = { '--lp-primary': t.primary, '--lp-accent': t.accent, '--lp-dark': t.dark, '--lp-from': t.gradientFrom, '--lp-to': t.gradientTo } as CSSProperties;
-  const name = data?.company.name ?? 'TuitionHub';
+  const name = data?.company.name ?? 'SR Software Technologies';
   const initials = name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
   return (
     <div style={vars} className="grid min-h-screen lg:grid-cols-[1fr_1.1fr]">

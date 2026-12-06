@@ -17,7 +17,7 @@ export async function save(key: string, value: J, by: string) {
     on conflict (key) do update set value = excluded.value, updated_at = now(), updated_by = excluded.updated_by`, [key, JSON.stringify(value), by]));
 }
 
-export const companyName = async () => (await settings()).companyName || 'TuitionHub';
+export const companyName = async () => (await settings()).companyName || 'SR Software Technologies';
 export const defaultTrialDays = async () => { const v = Number((await settings()).defaultTrialDays); return Number.isFinite(v) ? v : 30; };
 export const gstPercent = async () => Number((await settings()).gstPercent) || 0;
 

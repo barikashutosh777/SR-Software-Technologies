@@ -15,7 +15,7 @@
     "badge": "IT services · Software products · Internships",
     "title": "Websites, apps and software that",
     "highlight": "grow your business",
-    "subtitle": "TuitionHub is an IT company. We build websites, web and mobile apps and custom software, and we train students through real-project internships. Our hottest product right now: TuitionHub institution software for tuition centres, coaching institutes, schools, colleges and hostels.",
+    "subtitle": "SR Software Technologies is an IT company. We build websites, web and mobile apps and custom software, and we train students through real-project internships. Our hottest product right now: TuitionHub, institution software for tuition centres, coaching institutes, schools, colleges and hostels.",
     "primaryCta": "Try TuitionHub free",
     "secondaryCta": "See plans & pricing",
     "stats": [
@@ -34,8 +34,8 @@
     ]
   },
   "about": {
-    "title": "About TuitionHub",
-    "body": "We are an IT company that builds practical, affordable software. We design websites, develop web and mobile applications, deliver custom software and IT services for businesses, and train students through hands-on internships. Our flagship product, TuitionHub institution software, runs tuition centres, coaching institutes, schools, colleges and hostels.",
+    "title": "About SR Software Technologies",
+    "body": "SR Software Technologies is an IT company that builds practical, affordable software. We design websites, develop web and mobile applications, deliver custom software and IT services for businesses, and train students through hands-on internships. Our flagship product, TuitionHub, runs tuition centres, coaching institutes, schools, colleges and hostels.",
     "points": [
       "Website design & development",
       "Web and mobile app development",
@@ -46,7 +46,7 @@
     ]
   },
   "servicesTitle": "Our services",
-  "servicesSubtitle": "IT services, software products and internships",
+  "servicesSubtitle": "IT services, software products and internships from SR Software Technologies",
   "services": [
     {
       "id": "svc_1",

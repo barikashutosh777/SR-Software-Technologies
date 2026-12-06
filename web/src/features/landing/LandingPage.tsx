@@ -71,7 +71,7 @@ export function LandingPage() {
   const [bar, setBar] = useState(true);
   const [copied, setCopied] = useState('');
   useReveal(data);
-  useEffect(() => { if (data) document.title = data.company.name === 'TuitionHub' ? 'TuitionHub · IT services, software & internships' : `${data.company.name} · TuitionHub`; }, [data]);
+  useEffect(() => { if (data) document.title = `${data.company.name} · IT services, software & TuitionHub`; }, [data]);
 
   const vars = useMemo(() => {
     const t = data?.site.theme;
